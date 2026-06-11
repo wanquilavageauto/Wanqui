@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WANQUI - Lavage Auto Premium à Domicile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+line-height:1.6;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1607861716497-e65ab29fc7ac?auto=format&fit=crop&w=1800&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#d4af37;
+}
+
+.hero p{
+font-size:1.4rem;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+font-weight:600;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+text-align:center;
+color:#d4af37;
+margin-bottom:50px;
+font-size:2.5rem;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1b1b1b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 15px rgba(212,175,55,.2);
+}
+
+.card h3{
+color:#d4af37;
+margin-bottom:15px;
+}
+
+.tarifs{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.prix{
+background:#1a1a1a;
+padding:35px;
+border-radius:20px;
+text-align:center;
+border:2px solid #d4af37;
+}
+
+.prix h3{
+color:#d4af37;
+margin-bottom:15px;
+}
+
+.prix span{
+font-size:2rem;
+font-weight:bold;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.contact{
+background:#161616;
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+font-size:1.1rem;
+}
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:32px;
+text-decoration:none;
+color:white;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+z-index:1000;
+}
+
+.formulaire{
+max-width:700px;
+margin:auto;
+}
+
+.formulaire input,
+.formulaire textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:none;
+border-radius:10px;
+}
+
+.formulaire button{
+width:100%;
+padding:15px;
+background:#d4af37;
+border:none;
+font-weight:bold;
+cursor:pointer;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>WANQUI</h1>
+
+<p>
+Lavage Auto & Nettoyage Canapé Premium à Domicile
+</p>
+
+<p>
+Déplacement Gratuit partout en Île-de-France
+</p>
+
+<a href="#contact" class="btn">Réserver Maintenant</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2>Pourquoi choisir WANQUI ?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Déplacement Gratuit</h3>
+<p>Nous intervenons partout en Île-de-France.</p>
+</div>
+
+<div class="card">
+<h3>Service Premium</h3>
+<p>Produits professionnels et finitions haut de gamme.</p>
+</div>
+
+<div class="card">
+<h3>Disponible 7j/7</h3>
+<p>Intervention de 6h à 2h du matin.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Nos Prestations</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Lavage Intérieur</h3>
+<p>Aspiration, plastiques, vitres, désinfection.</p>
+</div>
+
+<div class="card">
+<h3>Lavage Extérieur</h3>
+<p>Nettoyage carrosserie, jantes et brillance.</p>
+</div>
+
+<div class="card">
+<h3>Shampoing Sièges</h3>
+<p>Résultat comme neuf.</p>
+</div>
+
+<div class="card">
+<h3>Nettoyage Canapé</h3>
+<p>Détachage et désinfection professionnelle.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Tarifs</h2>
+
+<div class="tarifs">
+
+<div class="prix">
+<h3>Catégorie A</h3>
+<span>49€</span>
+<p>Citadine / Petite Berline</p>
+</div>
+
+<div class="prix">
+<h3>Catégorie B</h3>
+<span>59€</span>
+<p>Berline / SUV Compact</p>
+</div>
+
+<div class="prix">
+<h3>Canapé</h3>
+<span>Sur devis</span>
+<p>Nettoyage professionnel à domicile</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Avant / Après</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7">
+<img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341">
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Réservation</h2>
+
+<div class="formulaire">
+
+<form>
+
+<input type="text" placeholder="Nom">
+
+<input type="tel" placeholder="Téléphone">
+
+<input type="email" placeholder="Email">
+
+<textarea rows="5" placeholder="Votre demande"></textarea>
+
+<button type="submit">
+Envoyer la demande
+</button>
+
+</form>
+
+</div>
+
+<p>📞 07 XX XX XX XX</p>
+
+<p>📱 WhatsApp disponible</p>
+
+<p>📍 Intervention partout en Île-de-France</p>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 WANQUI - Tous droits réservés
+</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/33700000000">
+💬
+</a>
+
+</body>
+</html>
